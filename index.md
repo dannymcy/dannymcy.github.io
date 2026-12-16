@@ -11,8 +11,9 @@ Run inside WSL, from the repo root:
     JEKYLL_NO_BUNDLER_REQUIRE=true jekyll serve --livereload --force_polling
 
 Then open http://localhost:4000 in your browser.
-It watches the repo, so saving index.md / _includes/*.md / _sass/*.scss
-rebuilds and refreshes the page automatically. Ctrl-C to stop.
+It watches the repo, so saving index.md / _includes/*.md /
+assets/css/site.css rebuilds and refreshes the page automatically.
+Ctrl-C to stop. (Changes to _config.yml need a restart.)
 
 Why --force_polling: the repo lives on the Windows drive (/mnt/c), and
 WSL does not deliver file-change events from there, so without polling
@@ -29,17 +30,26 @@ slow to resolve). Plain Jekyll 4.x renders this site fine, and the env
 var tells Jekyll to skip the Gemfile instead of erroring. This also
 means `bundle exec jekyll serve` will NOT work.
 ------------------------------------------------------------------
+HOUSE RULE FOR LINKS
+Links are shown in the highlight colour, except people's names, which keep
+the normal text colour (still clickable). To mark a link as a person, put
+{:.person} straight after it, with no space:
+
+    [Andrew Markham](https://www.cs.ox.ac.uk/people/andrew.markham/){:.person}
+
+Universities, companies, papers and everything else: write the link as usual.
+------------------------------------------------------------------
 {% endcomment %}
 
 ## About Me
 
-I am a final-year Ph.D. student in Computer Science at the [University of Oxford](https://www.ox.ac.uk), co-supervised by Prof. [Andrew Markham](https://www.cs.ox.ac.uk/people/andrew.markham/) and Prof. [Niki Trigoni](https://en.wikipedia.org/wiki/Niki_Trigoni). My study is generously funded by the EPSRC DTP International Doctoral Scholarship. I had the privilege of collaborating closely with [Xavier Puig](https://www.xavierpuigf.com/) and [Ruta Desai](https://rutadesai.github.io/) at [FAIR, Meta](https://ai.meta.com/research/#fundamental-and-applied), and with [Diego Romeres](https://scholar.google.com/citations?user=KoO7Z04AAAAJ&hl=en) and [Chiori Hori](https://www.merl.com/people/chori) at [Mitsubishi Robotics](https://www.merl.com/research/robotics). I also spent wonderful times interning at [IBM](https://research.ibm.com/) (2025), [Roku](https://www.roku.com/en-gb/) (2024), and [Flower Labs](https://flower.ai/) (2023).
+I am a final-year Ph.D. student in Computer Science at the [University of Oxford](https://www.ox.ac.uk), co-supervised by Prof. [Andrew Markham](https://www.cs.ox.ac.uk/people/andrew.markham/){:.person} and Prof. [Niki Trigoni](https://en.wikipedia.org/wiki/Niki_Trigoni){:.person}. My study is generously funded by the EPSRC DTP International Doctoral Scholarship. I had the privilege of collaborating closely with [Xavier Puig](https://www.xavierpuigf.com/){:.person} and [Ruta Desai](https://rutadesai.github.io/){:.person} at [FAIR, Meta](https://ai.meta.com/research/#fundamental-and-applied), and with [Diego Romeres](https://scholar.google.com/citations?user=KoO7Z04AAAAJ&hl=en){:.person} and [Chiori Hori](https://www.merl.com/people/chori){:.person} at [Mitsubishi Robotics](https://www.merl.com/research/robotics). I also spent wonderful times interning at [IBM](https://research.ibm.com/) (2025), [Roku](https://www.roku.com/en-gb/) (2024), and [Flower Labs](https://flower.ai/) (2023).
 
-Prior to my Ph.D., I worked as a research assistant in [Cambridge Machine Learning Systems Lab](https://mlsys.cst.cam.ac.uk/), supervised by Prof. [Nicholas Lane](https://niclane.org/). I obtained my B.S.E. degree from [University of Michigan](https://umich.edu/), completing multiple projects under the guidances of Prof. [Andrew Owens](https://andrewowens.com/), Prof. [Wenzhen Yuan](https://siebelschool.illinois.edu/about/people/all-faculty/yuanwz), and Prof. [Paul Green](https://www.umtri.umich.edu/people/green-paul-a/).
+Prior to my Ph.D., I worked as a research assistant in [Cambridge Machine Learning Systems Lab](https://mlsys.cst.cam.ac.uk/), supervised by Prof. [Nicholas Lane](https://niclane.org/){:.person}. I obtained my B.S.E. degree from [University of Michigan](https://umich.edu/), completing multiple projects under the guidances of Prof. [Andrew Owens](https://andrewowens.com/){:.person}, Prof. [Wenzhen Yuan](https://siebelschool.illinois.edu/about/people/all-faculty/yuanwz){:.person}, and Prof. [Paul Green](https://www.umtri.umich.edu/people/green-paul-a/){:.person}.
 
-<p style="margin-bottom: 10px;"><span style="display: block !important; background: #E8F5E9 !important; border-left: 3px solid #A5D6A7 !important; color: black !important; padding: 14px 18px !important; border-radius: 8px !important; font-weight: 700 !important; font-style: normal !important;">🎓 I expect to graduate by July 2027 and will be <span style="color: #FF2800 !important;">on the job market</span> from early 2027. I am open to internships and full-time roles worldwide. I'd appreciate it if you reached out about opportunities!</span></p>
+<p class="callout">🎓 I expect to graduate by July 2027 and will be <span class="hot">on the job market</span> from early 2027. I am open to internships and full-time roles worldwide. I'd appreciate it if you reached out about opportunities!</p>
 
-<p><span style="display: block !important; background: #E8F5E9 !important; border-left: 3px solid #A5D6A7 !important; color: black !important; padding: 14px 18px !important; border-radius: 8px !important; font-weight: 700 !important; font-style: normal !important;">📬 I enjoy collaborating on research and projects. Feel free to reach out if you are interested in a potential collaboration!</span></p>
+<p class="callout">📬 I enjoy collaborating on research and projects. Feel free to reach out if you are interested in a potential collaboration!</p>
 <!-- D9E9CF -->
 
 <!-- <p style="color:red;">I am actively looking for a research internship for Summer 2025. Feel free to contact me for any research opportunities!</p> -->
@@ -73,14 +83,14 @@ On the side, I also enjoy working with vision applications that utilize various 
 - **[May. 2023]** Started my second internship at Adobe Research! (Mentors: [Matheus Gadelha](http://mgadelha.me), [Thibault Groueix](https://imagine.enpc.fr/~groueixt/), [Matthew Fisher](https://techmatt.github.io), and [Radomir Mech](https://research.adobe.com/person/radomir-mech/))
 - **[Dec. 2022]** Defended my [Transfer of Status](https://www.ox.ac.uk/students/academic/guidance/graduate/research/status/DPhil) viva (Examiners: [Prof. Yarin Gal](https://www.cs.ox.ac.uk/people/yarin.gal/website/), [Prof. Ronald Clark](https://www.ron-clark.com)). -->
 - **[Oct. 2026]** Our paper FurnitureVLA was accepted to CoRL Action Gap Workshop!
-- **[Nov. 2025]** Started my internship at Mitsubishi Electric Research Laboratories! (Mentors: [Diego Romeres](https://scholar.google.com/citations?user=KoO7Z04AAAAJ&hl=en), [Chiori Hori](https://www.merl.com/people/chori))
+- **[Nov. 2025]** Started my internship at Mitsubishi Electric Research Laboratories! (Mentors: [Diego Romeres](https://scholar.google.com/citations?user=KoO7Z04AAAAJ&hl=en){:.person}, [Chiori Hori](https://www.merl.com/people/chori){:.person})
 - **[Sep. 2025]** Our paper COOPERA was accepted to NeurIPS 2025 and selected as Spotlight!
-- **[Jun. 2025]** Started my internship at IBM Research! (Mentor: [Dave Braines](https://research.ibm.com/people/david-braines))
-- **[Apr. 2025]** Started my research consultant role at Mitsubishi Electric Research Laboratories! (Mentors: [Diego Romeres](https://scholar.google.com/citations?user=KoO7Z04AAAAJ&hl=en), [Chiori Hori](https://www.merl.com/people/chori))
-- **[Jan. 2025]** Defended my [Transfer of Status](https://www.ox.ac.uk/students/academic/guidance/graduate/research/status/DPhil) viva (Examiners: Prof. [Alessandro Abate](https://www.cs.ox.ac.uk/people/alessandro.abate/), Prof. [Ioannis Havoutis](https://ihavoutis.github.io/)).
+- **[Jun. 2025]** Started my internship at IBM Research! (Mentor: [Dave Braines](https://research.ibm.com/people/david-braines){:.person})
+- **[Apr. 2025]** Started my research consultant role at Mitsubishi Electric Research Laboratories! (Mentors: [Diego Romeres](https://scholar.google.com/citations?user=KoO7Z04AAAAJ&hl=en){:.person}, [Chiori Hori](https://www.merl.com/people/chori){:.person})
+- **[Jan. 2025]** Defended my [Transfer of Status](https://www.ox.ac.uk/students/academic/guidance/graduate/research/status/DPhil) viva (Examiners: Prof. [Alessandro Abate](https://www.cs.ox.ac.uk/people/alessandro.abate/){:.person}, Prof. [Ioannis Havoutis](https://ihavoutis.github.io/){:.person}).
 - **[Sep. 2024]** Our paper SpatialPIN got accepted into NeurIPS 2024!
-- **[Jul. 2024]** Started my internship at Roku Advanced Development! (Mentor: [Michael Sanders](http://linkedin.com/in/michael-sanders-8b52b1164))
-- **[Jun. 2024]** Started my research collaboration with Meta FAIR! (Mentors: [Xavier Puig](https://www.xavierpuigf.com/), [Ruta Desai](https://rutadesai.github.io/))
+- **[Jul. 2024]** Started my internship at Roku Advanced Development! (Mentor: [Michael Sanders](http://linkedin.com/in/michael-sanders-8b52b1164){:.person})
+- **[Jun. 2024]** Started my research collaboration with Meta FAIR! (Mentors: [Xavier Puig](https://www.xavierpuigf.com/){:.person}, [Ruta Desai](https://rutadesai.github.io/){:.person})
 - **[Oct. 2023]** Started my Ph.D. journey at the University of Oxford.
 
 
