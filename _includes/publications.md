@@ -8,6 +8,10 @@
   - data-rank is the paper's position when that filter is selected (1 = first).
   - To add a paper: copy an <article> block, edit it, set data-group and data-rank.
     The counts on the buttons update by themselves.
+  - Thumbnails are small copies (1000 px wide JPEGs) in
+    assets/img/paper_teasers/small/, so the page loads fast. The full-size
+    originals stay in assets/img/paper_teasers/. For a new paper, save a copy
+    about 1000 px wide into small/ and set width/height to that copy's size.
 {% endcomment %}
 
 <div class="filters" id="filters" role="group" aria-label="Filter publications by research theme">
@@ -22,7 +26,7 @@
 
 <article class="publication reveal" data-group="robot" data-rank="1">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/furniturevla.jpg" alt="FurnitureVLA teaser" width="4266" height="2176" loading="lazy">
+    <img src="assets/img/paper_teasers/small/furniturevla.jpg" alt="FurnitureVLA teaser" width="1000" height="510" loading="lazy">
     <abbr class="badge">CoRL</abbr>
   </div>
   <div class="pub-body">
@@ -38,7 +42,7 @@
 
 <article class="publication reveal" data-group="robot" data-rank="2">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/cyclevla.png" alt="CycleVLA teaser" width="2812" height="2016" loading="lazy">
+    <img src="assets/img/paper_teasers/small/cyclevla.jpg" alt="CycleVLA teaser" width="1000" height="717" loading="lazy">
     <abbr class="badge">ArXiv</abbr>
   </div>
   <div class="pub-body">
@@ -55,7 +59,7 @@
 
 <article class="publication reveal" data-group="robot" data-rank="3">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/pgx.png" alt="PGX teaser" width="1503" height="1059" loading="lazy">
+    <img src="assets/img/paper_teasers/small/pgx.jpg" alt="PGX teaser" width="1000" height="705" loading="lazy">
     <abbr class="badge">ArXiv</abbr>
   </div>
   <div class="pub-body">
@@ -71,7 +75,7 @@
 
 <article class="publication reveal" data-group="multimodal" data-rank="2">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/cairn.png" alt="CAIRN teaser" width="1077" height="748" loading="lazy">
+    <img src="assets/img/paper_teasers/small/cairn.jpg" alt="CAIRN teaser" width="1000" height="695" loading="lazy">
     <abbr class="badge">NeurIPS</abbr>
   </div>
   <div class="pub-body">
@@ -81,14 +85,14 @@
     <div class="links">
       <a href="https://oceansdepp.github.io/cairn_web/" target="_blank" rel="noopener">Project Page</a>
       <a href="https://arxiv.org/abs/2607.06534" target="_blank" rel="noopener">Paper</a>
-      <a href="https://github.com/USER/CAIRN" target="_blank" rel="noopener">Code</a>
+      <a href="https://github.com/OceansDepp/CAIRN" target="_blank" rel="noopener">Code</a>
     </div>
   </div>
 </article>
 
 <article class="publication reveal" data-group="agentic" data-rank="3">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/embewebagent.png" alt="EmbeWebAgent teaser" width="1321" height="939" loading="lazy">
+    <img src="assets/img/paper_teasers/small/embewebagent.jpg" alt="EmbeWebAgent teaser" width="1000" height="711" loading="lazy">
     <abbr class="badge">ArXiv</abbr>
   </div>
   <div class="pub-body">
@@ -105,7 +109,7 @@
 
 <article class="publication reveal" data-group="agentic" data-rank="1">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/hri.png" alt="COOPERA teaser" width="2971" height="1037" loading="lazy">
+    <img src="assets/img/paper_teasers/small/hri.jpg" alt="COOPERA teaser" width="1000" height="349" loading="lazy">
     <abbr class="badge">NeurIPS</abbr>
   </div>
   <div class="pub-body">
@@ -124,7 +128,7 @@
 
 <article class="publication reveal" data-group="agentic" data-rank="2">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/kitchenvla.png" alt="KitchenVLM teaser" width="3378" height="2033" loading="lazy">
+    <img src="assets/img/paper_teasers/small/kitchenvla.jpg" alt="KitchenVLM teaser" width="1000" height="602" loading="lazy">
     <abbr class="badge">ICRA</abbr>
   </div>
   <div class="pub-body">
@@ -143,7 +147,7 @@
 
 <article class="publication reveal" data-group="multimodal" data-rank="1">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/spatialpin.png" alt="SpatialPIN teaser" width="4569" height="1852" loading="lazy">
+    <img src="assets/img/paper_teasers/small/spatialpin.jpg" alt="SpatialPIN teaser" width="1000" height="405" loading="lazy">
     <abbr class="badge">NeurIPS</abbr>
   </div>
   <div class="pub-body">
@@ -160,7 +164,7 @@
 
 <article class="publication reveal" data-group="other" data-rank="1">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/fedxgbllr.png" alt="Federated gradient boosting teaser" width="4185" height="2298" loading="lazy">
+    <img src="assets/img/paper_teasers/small/fedxgbllr.jpg" alt="Federated gradient boosting teaser" width="1000" height="549" loading="lazy">
     <abbr class="badge">EuroMLSys</abbr>
   </div>
   <div class="pub-body">
@@ -177,7 +181,7 @@
 
 <article class="publication reveal" data-group="multimodal" data-rank="3">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/touch_go.png" alt="Touch and Go teaser" width="2052" height="1026" loading="lazy">
+    <img src="assets/img/paper_teasers/small/touch_go.jpg" alt="Touch and Go teaser" width="1000" height="500" loading="lazy">
     <abbr class="badge">NeurIPS</abbr>
   </div>
   <div class="pub-body">
@@ -196,7 +200,7 @@
 
 <article class="publication reveal" data-group="other" data-rank="2">
   <div class="thumb">
-    <img src="assets/img/paper_teasers/geospatial.png" alt="Geospatial semantic segmentation teaser" width="6426" height="3681" loading="lazy">
+    <img src="assets/img/paper_teasers/small/geospatial.jpg" alt="Geospatial semantic segmentation teaser" width="1000" height="573" loading="lazy">
     <abbr class="badge">CVPR</abbr>
   </div>
   <div class="pub-body">
