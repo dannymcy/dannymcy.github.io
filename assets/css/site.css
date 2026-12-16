@@ -15,7 +15,8 @@
      the colour of the text around them (still clickable, underlined on hover).
      Mark a person link with class "person": in Markdown write
      [Name](url){:.person}
-   - Links in Industry Experience and Services are plain text colour too.
+   - Links in News, Industry Experience and Services are plain text colour
+     too, whatever they point to.
    - The top banner is one plain colour: no gradient, no glow, no pattern.
    - The page background is plain white.
    ========================================================================== */
@@ -84,11 +85,12 @@ body {
 
 [hidden] { display: none !important; }
 
-/* House rule: links use the highlight colour; people's names do not. */
+/* House rule: links use the highlight colour; people's names and links in
+   News do not. */
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
-a.person { color: inherit; }
-a.person:hover { color: var(--accent); }
+a.person, #news a { color: inherit; }
+a.person:hover, #news a:hover { color: var(--accent); }
 
 h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; margin: 0; }
 strong { font-weight: 600; }
@@ -384,13 +386,24 @@ section:last-of-type { padding-bottom: 40px; }
   align-self: center;
   overflow: hidden;
   line-height: 0;
-  background: #fff;
   border-radius: 8px;
   /* no border line; a soft shadow shows where the teaser ends, so the venue
      tag reads as attached to it even when the image has white margins */
   box-shadow: 0 1px 2px rgba(20, 28, 40, .10), 0 6px 16px -8px rgba(20, 28, 40, .24);
 }
-.thumb img { display: block; width: 100%; height: auto; }
+/* Two details keep a light fringe from showing around the venue tag's rounded
+   corner in dark mode:
+   - the white backing (several teasers are transparent PNGs) sits on the
+     image, not on .thumb;
+   - the image's own top-left corner is cut a little deeper than the frame's,
+     so nothing light lies under the tag's edge. The tag hides the cut. */
+.thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border-top-left-radius: 14px;
+}
 
 /* venue tag tucked into the top-left corner of each teaser */
 .thumb .badge {

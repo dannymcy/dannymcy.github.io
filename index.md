@@ -38,6 +38,7 @@ the normal text colour (still clickable). To mark a link as a person, put
     [Andrew Markham](https://www.cs.ox.ac.uk/people/andrew.markham/){:.person}
 
 Universities, companies, papers and everything else: write the link as usual.
+Links inside News are never highlighted, so nothing needs marking there.
 ------------------------------------------------------------------
 {% endcomment %}
 
