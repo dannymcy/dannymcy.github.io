@@ -8,9 +8,9 @@ email: chenyang.ma [at] cs.ox.ac.uk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Chenyang Ma, Danny Ma, University of Oxford, embodied AI, robotics, robot learning, foundation models, vision-language-action, agentic AI
+description: "Chenyang (Danny) Ma, final-year Ph.D. student in Computer Science at the University of Oxford. Research on embodied AI, robotics and foundation models."
+canonical: https://dannymcy.github.io/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
